@@ -1,14 +1,14 @@
-# Testing a custom sidebar
+## Testing a custom sidebar
 </b></b>
 
-# The basics
+## The basics
 * Unix tutorial
 * Git and Github
 * etc.
 
 </b></b>
 
-# MOSOM1
+## MOSOM1
 * Overview
 * The data
 * Analysis tutorial
