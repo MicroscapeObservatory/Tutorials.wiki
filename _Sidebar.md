@@ -4,11 +4,20 @@
 ## The basics
 * Unix tutorial
 * Git and Github
-* etc.
+* Make your project website
+
+</b></b>
+
+## The NGS Dashboard
+* Tour the dashboard
+* Input data format
+* Data analysis tutorial
+* Meet a real dataset
 
 </b></b>
 
 ## MOSOM1
-* Overview
-* The data
-* Analysis tutorial
+* Overview & learning objectives
+* Data description
+* Data analysis & interpretation
+* Reflection
