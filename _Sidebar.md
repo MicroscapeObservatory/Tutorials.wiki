@@ -1,7 +1,4 @@
-## Testing a custom sidebar
-</b></b>
-
-## The basics
+# The basics
 * Unix tutorial
 * Git and Github
 * Make your project website
