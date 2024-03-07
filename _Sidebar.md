@@ -2,6 +2,7 @@
 * Unix tutorial
 * Git and Github
 * Make your project website
+* Contributing to this wiki
 
 </b></b>
 
