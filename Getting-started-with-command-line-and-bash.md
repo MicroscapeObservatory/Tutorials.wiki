@@ -66,7 +66,7 @@ You may find it helpful to open your file navigator/manager (Explorer, Finder, e
 1. Use the List command `ls` to view the contents of the working directory. Type `ls` into the command and press enter. You may notice files and folders are shown in different colours.
 1. You should see a list of files and folders that are in this directory. Remembering that directories are case-sensitive, use `cd` to change the Working Directory to your Desktop folder. Note that you can use tab to autocomplete based on the directory's file/folder names. Example: `De+tab` to autocomplete `Desktop`
 1. Now that your are working in your Desktop folder, enter the appropriate command to view the contents.
-1. The `.` and `..` can be used in a filepath to mean the current working directory (`.`) and the folder above the current working directory (`..`). View the contents one folder above your Desktop `ls ..` (Remember, is your HOME directory)
+1. The `.` and `..` can be used in a filepath to mean the current working directory (`.`) and the folder above the current working directory (`..`). View the contents one folder above your Desktop `ls ..` (Which you may remember, is your HOME directory)
 1. Try to combine it all:
 <details> 
   <summary>(Click to show answer) Without navigating away from the Desktop, list the contents of some other folder in your HOME directory using 1 command. </summary>
