@@ -7,7 +7,8 @@
 </b></b>
 
 ## NGS Pelorus
-* [Tour Pelorus](Tour-Pelorus) 
+* [Tour Pelorus](Tour-Pelorus)
+  - [Public Access Login](Tour-Pelorus#public-access-login)
 * [Using Pelorus](Tour-Pelorus#pelorus-inputs-layout-and-data-preparation)
   - [Data inputs](Tour-Pelorus#Tour-Pelorus#data-inputs)
   - [Best practices](Tour-Pelorus#best-practices)
