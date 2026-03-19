@@ -16,7 +16,7 @@
   - [Alpha and Beta Diversity Help](Tour-Pelorus#alpha-and-beta-diversity-help)
   - [Subsampleing Ranking and Forward (SuRF) Selection Help](Tour-Pelorus#alpha-and-beta-diversity-help)
   - [Abundance Bar Chart (ABC) Help](https://github.com/MicroscapeObservatory/Tutorials/wiki/Tour-Pelorus#abundance-bar-chart-abc-help)
-* Meet a real dataset]
+* Meet a real dataset
 
 </b></b>
 
