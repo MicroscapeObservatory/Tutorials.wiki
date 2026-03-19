@@ -9,7 +9,7 @@
 ## NGS Pelorus
 * [Tour Pelorus](Tour-Pelorus) 
 * [Input data format](Tour-Pelorus#pelorus-inputs-layout-and-data-preparation)
-* [Data analysis tutorial](Tour-Pelorus#Tutorials)
+* [Data analysis tutorials](Tour-Pelorus#Tutorials)
   - [Poisson Principal Component Analysis (PPCA)](Tour-Pelorus#poisson-principal-component-analysis-ppca-map-of-community-wide-variation)
   - [Differential Abundance (DA) Diagnostics](Tour-Pelorus#differential-abundance-da-diagnostics)
   - [Non-negative Matrix Factorization (NMF)](Tour-Pelorus#non-negative-matrix-factorization-nmf-community-assembly-dynamics)
