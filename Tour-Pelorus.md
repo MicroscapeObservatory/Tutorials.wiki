@@ -1,5 +1,7 @@
 # Public Access Login
 
+Pelorus can be accessed at [https://cwrs.shinyapps.io/NGS_Pelorus/](https://cwrs.shinyapps.io/NGS_Pelorus/)
+
 Username: MOSOM<br/>
 Password: c1t1z3n-$c13nc3
 
