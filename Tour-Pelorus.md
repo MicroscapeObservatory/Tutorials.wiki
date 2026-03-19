@@ -7,9 +7,7 @@ Password: c1t1z3n-$c13nc3
 
 # Help Guide
 
-Welcome to the help section. For consolidated documentation covering all Pelorus help sections in one page, please see the [Microscape Observatory](https://github.com/MicroscapeObservatory) Github Wiki.
-
-**For individual tool guidance with screenshot walkthroughs, info-graphics, and step-by-step instructions, please see the *Help* icons in each tool tab.**
+Welcome to the NGS Pelorus help page. For individual tool guidance with screenshot walkthroughs, info-graphics, and step-by-step instructions, please see the [tutorial sections](#Tutorials) for each tool below.
 
 This section provides help with the overall workflow of Pelorus including formatting, best practices, example parameter settings, and troubleshooting common problems. Interpretation of results is provided on the Wiki, in individual **Help** icons, and in the full paper for Pelorus, currently under peer-review. We employed three novel microbiome datasetd (DS1-3), available from the [Borealis Dataverse](https://doi.org/10.5683/SP3/X0TKAF), to demonstrate technical application of Pelorus tools in diverse microbiome environments with varied metadata. Demonstration datasets are used as template examples that users can download and use to analagously match formatting of their own data.
 
