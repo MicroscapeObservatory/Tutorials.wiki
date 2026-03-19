@@ -116,6 +116,8 @@ Most common problems encountered while using Pelorus trigger a notification warn
 * SuR(F) response variables must be binary or numeric valued. In addition, SuR variable ranking may not select any variables so you will not be able to proceed with SuRF variable selection.
 * Too many variables to properly visualize (e.g., too many taxa bars in a bar chart to distinguish)
 
+# Tutorials
+
 ## Poisson Principal Component Analysis (PPCA) Map of Community-wide Variation
 
 1. **Data input:** Upload sample counts table of sequence variables (e.g., ASVs/OTUs) in required format. Select the checkbox for *Samples as columns* if your samples are columns.

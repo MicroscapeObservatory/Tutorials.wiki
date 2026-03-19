@@ -8,9 +8,15 @@
 
 ## NGS Pelorus
 * [Tour Pelorus](Tour-Pelorus) 
-* Input data format
-* Data analysis tutorial
-* Meet a real dataset
+* [Input data format](Tour-Pelorus#pelorus-inputs-layout-and-data-preparation)
+* [Data analysis tutorial](Tour-Pelorus#Tutorials)
+  - [Poisson Principal Component Analysis (PPCA)](Tour-Pelorus#poisson-principal-component-analysis-ppca-map-of-community-wide-variation)
+  - [Differential Abundance (DA) Diagnostics](Tour-Pelorus#differential-abundance-da-diagnostics)
+  - [Non-negative Matrix Factorization (NMF)](Tour-Pelorus#non-negative-matrix-factorization-nmf-community-assembly-dynamics)
+  - [Alpha and Beta Diversity Help](Tour-Pelorus#alpha-and-beta-diversity-help)
+  - [Subsampleing Ranking and Forward (SuRF) Selection Help](Tour-Pelorus#alpha-and-beta-diversity-help)
+  - [Abundance Bar Chart (ABC) Help](https://github.com/MicroscapeObservatory/Tutorials/wiki/Tour-Pelorus#abundance-bar-chart-abc-help)
+* Meet a real dataset]
 
 </b></b>
 
