@@ -6,8 +6,8 @@
 
 </b></b>
 
-## The NGS Dashboard
-* Tour the dashboard
+## NGS Pelorus
+* [Tour Pelorus](Tour-Pelorus) 
 * Input data format
 * Data analysis tutorial
 * Meet a real dataset
