@@ -1,0 +1,24 @@
+
+### Expanded Design 
+
+
+<img width="642" height="443" alt="Screenshot 2026-11-24 at 10 52 32" src="https://github.com/user-attachments/assets/e7a27846-213d-4544-8e78-db73aee1892d" />
+
+
+### Dalhousie Sustainable Development Goals Expo Poster 
+
+<img width="744" height="556" alt="Screenshot 2026-11-24 at 10 53 22" src="https://github.com/user-attachments/assets/965a2931-b22e-42d1-a668-2e0fe25e1d91" />
+
+
+## Teaching Supplementals 
+
+eDNA
+
+<img width="244" height="617" alt="Screenshot 2026-11-24 at 10 55 40" src="https://github.com/user-attachments/assets/466c3c3e-68ad-4c47-b9e5-93ac2d467194" />
+
+
+Alpha & Beta Diversity  
+
+<img width="244" height="617" alt="Screenshot 2026-11-24 at 10 56 21" src="https://github.com/user-attachments/assets/605970ba-d5d1-4712-8bfd-0ce1b38f975e" />
+
+
