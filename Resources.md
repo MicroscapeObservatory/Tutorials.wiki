@@ -24,21 +24,21 @@ Alpha & Beta Diversity
 
 ## Classroom Slideshows
 
-###Who are We?
+### Who are We?
 
  https://Canva.link/MOSOMIntro  
 
 
-###How to Research
+### How to Research
 
 https://canva.link/mosomresearchhowto  
 
 
-##What are Microbes?
+### What are Microbes?
 
 [https://docs.google.com/MOSOMs Microbes](https://docs.google.com/presentation/d/1In5Y7PUtCbNRF3arXsVYIrsmEf96gZFUqn729LiHtqs/edit?usp=sharing)
 
 
-##eDNA Analysis 
+### eDNA Analysis 
 
 [https://docs.google.com/MOSOM eDNA Analysis](https://docs.google.com/presentation/d/18uOyUtZTWoe_MuHet3BpNDTQFwgctW_yy_7RHJP35to/edit?usp=sharing)
