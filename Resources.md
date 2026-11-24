@@ -31,6 +31,11 @@ Alpha & Beta Diversity
 <img width="244" height="617" alt="Screenshot 2026-11-24 at 10 56 21" src="https://github.com/user-attachments/assets/605970ba-d5d1-4712-8bfd-0ce1b38f975e" />
 
 
+Completion Certificate 
+
+<img width="835" height="583" alt="Screenshot 2026-11-24 at 11 09 35" src="https://github.com/user-attachments/assets/08f87071-891d-4c11-a4a2-890c85182665" />
+
+
 ## Classroom Slideshows
 
 ### Who are We?
