@@ -7,3 +7,5 @@ Here you will find links to tutorials for all the major platforms and tools used
 1. [Git and GitHub](https://github.com/MicroscapeObservatory/Tutorials/wiki/Git-and-GitHub)
 
 1. [NGS Pelorus](https://github.com/MicroscapeObservatory/Tutorials/wiki/Tour-Pelorus)
+
+1. [Resources](https://github.com/MicroscapeObservatory/Tutorials/wiki/Resources) 
