@@ -10,6 +10,11 @@
 <img width="744" height="556" alt="Screenshot 2026-11-24 at 10 53 22" src="https://github.com/user-attachments/assets/965a2931-b22e-42d1-a668-2e0fe25e1d91" />
 
 
+### Dalhousie ILE Academic Poster 
+
+<img width="988" height="731" alt="Screenshot 2026-11-24 at 11 08 32" src="https://github.com/user-attachments/assets/f1035150-c6d1-4075-855e-670847e3df68" />
+
+
 ## Course Outline 
 
 [https://docs.google.com/MOSOM Module 1/2 Outline](https://docs.google.com/document/d/1rJSOiEmCmJrUiOgHR2Hi6Puh3rgwqEId62lUFXFPmMA/edit?usp=sharing)
