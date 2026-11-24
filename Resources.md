@@ -51,3 +51,10 @@ https://canva.link/mosomresearchhowto
 ### eDNA Analysis 
 
 [https://docs.google.com/MOSOM eDNA Analysis](https://docs.google.com/presentation/d/18uOyUtZTWoe_MuHet3BpNDTQFwgctW_yy_7RHJP35to/edit?usp=sharing)
+
+
+## Partnerships 
+
+### TD Grant Annual Report 
+
+<img width="445" height="591" alt="Screenshot 2026-11-24 at 11 04 31" src="https://github.com/user-attachments/assets/318ff5c4-af41-4690-86dc-038d627679bd" />
