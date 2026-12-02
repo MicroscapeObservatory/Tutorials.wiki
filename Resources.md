@@ -30,7 +30,8 @@
 
 ## Course Outline 
 
-[https://docs.google.com/MOSOM Module 1/2 Outline](https://docs.google.com/document/d/1rJSOiEmCmJrUiOgHR2Hi6Puh3rgwqEId62lUFXFPmMA/edit?usp=sharing)
+[MOSOM Module 1 & 2 Outline.pdf](https://github.com/user-attachments/files/35747445/MOSOM.Module.1.2.Outline.pdf)
+
 
 ## Teaching Supplementals 
 
