@@ -59,7 +59,7 @@ Completion Certificate
 
 ### Citizen Science 
 
-[https://docs.google.com/Undergrad Research MOSOM](https://docs.google.com/presentation/d/13mnxwVUG2v1CPDQGGzJ5u5xoz6AvzLvbsi21ChjTjps/edit?usp=sharing)
+[DISP Citizens Science Research Presentation .pdf](https://github.com/user-attachments/files/35747565/DISP.Citizens.Science.Research.Presentation.pdf)
 
 
 ### How to Research
@@ -69,12 +69,12 @@ https://canva.link/mosomresearchhowto
 
 ### What are Microbes?
 
-[https://docs.google.com/MOSOMs Microbes](https://docs.google.com/presentation/d/1In5Y7PUtCbNRF3arXsVYIrsmEf96gZFUqn729LiHtqs/edit?usp=sharing)
+[MOSOM Slides.pdf](https://github.com/user-attachments/files/35747577/MOSOM.Slides.pdf)
 
 
 ### eDNA Analysis 
 
-[https://docs.google.com/MOSOM eDNA Analysis](https://docs.google.com/presentation/d/18uOyUtZTWoe_MuHet3BpNDTQFwgctW_yy_7RHJP35to/edit?usp=sharing)
+[MOSOMs eDNA Analysis (1).pdf](https://github.com/user-attachments/files/35747583/MOSOMs.eDNA.Analysis.1.pdf)
 
 
 ## Partnerships 
